@@ -10,6 +10,12 @@
 #
 # Run as a user in the 'libvirt' group (or with sudo) since it uses qemu:///system.
 # ISO Path is /var/lib/libvirt/images/ubuntu-26.04-live-server-amd64.iso 
+#
+# REQUIRED 
+# Packages:
+#   - sudo apt install qemu-system-x86 libvirt-daemon-system libvirt-clients virtinst bridge-utils -y
+#   - BIOS of server must be set to allow virtualization (Can check with kvm-ok)
+#   - systemctl start libvirtd (enable on startup with: systemctl enable libvirtd) 
 
 set -euo pipefail
 
