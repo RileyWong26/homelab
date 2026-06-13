@@ -9,6 +9,7 @@
 #   - warns up front about the qemu/libvirt-qemu home-directory permission trap
 #
 # Run as a user in the 'libvirt' group (or with sudo) since it uses qemu:///system.
+# ISO Path is /var/lib/libvirt/images/ubuntu-26.04-live-server-amd64.iso 
 
 set -euo pipefail
 
